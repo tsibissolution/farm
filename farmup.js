@@ -62,6 +62,7 @@ const plantSeed = [
   {"userGardensIDs":"68c2eb6a7e204da0fe55f668","userBedsIDs":"6aea14ab4aa03d16a65e846e","seedIDs":"673e0c942c7bfd708b35243b","growthTime": 1020000},
   {"userGardensIDs":"68c2eb6a7e204da0fe55f668","userBedsIDs":"6af766984aa03d16a6bcf40d","seedIDs":"683dbe2ba9ec974575a4bf3c","growthTime": 15600000},
   {"userGardensIDs":"68c2eb6a7e204da0fe55f668","userBedsIDs":"6ae4bc834aa03d16a671fc87","seedIDs":"6a997a87146b5c4a5f9c2817","growthTime": 57600000},
+  {"userGardensIDs":"68c2eb6a7e204da0fe55f668","userBedsIDs":"6b1439dd5c66ac4b1ba533c9","seedIDs":"6af318b49fa4c16b7695d94d","growthTime": 22068000}
   
 ];
 
